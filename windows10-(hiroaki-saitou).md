@@ -9,5 +9,5 @@
 * 新たな「クラウドからのOSリカバリーオプション」
 
 ## windows Sandboxの機能強化
-### windows sandboxとは
-* CPUが持つ仮想マシン支援機能（Intel VT/AMD-V)を利用するソフトウェア
+　2019年にwindows10の「バージョン1903」で導入された。
+　このwindoows Sandboxコンポーネントにより、ユーザーは最小構成環境で仮想マシンを起動できるようになった。
