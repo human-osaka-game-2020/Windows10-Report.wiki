@@ -9,3 +9,5 @@
 * 新たな「クラウドからのOSリカバリーオプション」
 
 ## windows Sandboxの機能強化
+### windows sandboxとは
+* CPUが持つ仮想マシン支援機能（Intel VT/AMD-V)を利用するソフトウェア
