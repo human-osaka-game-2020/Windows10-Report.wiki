@@ -1,6 +1,6 @@
-# windows 10(update)#
+# windows 10(update)
 
-## 今回のアップデートの内容## 
+## 今回のアップデートの内容
 * Windows Sandboxの機能強化
 * Wi-Fi 6とWPA3のサポート
 * 「System Guard Secure Launch」の改良
@@ -8,4 +8,4 @@
 * FIDO2に対するサポートの強化
 * 新たな「クラウドからのOSリカバリーオプション」
 
-## windows Sandboxの機能強化##
+## windows Sandboxの機能強化
