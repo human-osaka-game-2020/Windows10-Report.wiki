@@ -55,7 +55,7 @@ Windows10バージョン2004では、以下の機能が削除されます。
 ・OSに統合された従来の**Cortana**
 ・Windows To Go
 ・「モバイルプラン」「メッセージング」アプリ
-参考→
+参考→*https://docs.microsoft.com/en-us/windows/deployment/planning/windows-10-removed-features*
 
 # 感じたこと
 今まで、パソコンでゲームをしていたが、Windowsについて、詳しく調べる機会がなかったので、たくさん知識をつける機会ができて、とても良い経験になった。
