@@ -1,15 +1,15 @@
 # Windows10 2004 (May 2020 Update)についてのレポート  
 |氏名|ページ|
 |:--:|---|
-|相坂 佑真| [Aisaka's wiki](https://github.com/human-osaka-game-2020/Windows10-Report/wiki/%E7%9B%B8%E5%9D%82%E3%80%80%E4%BD%91%E7%9C%9F(Aisaka-Yuma)windows10-2004up%E8%AA%B2%E9%A1%8C) |
+|相坂 佑真| [Aisaka's wiki](wiki/%E7%9B%B8%E5%9D%82%E3%80%80%E4%BD%91%E7%9C%9F(Aisaka-Yuma)windows10-2004up%E8%AA%B2%E9%A1%8C) |
 |大上 篤史||
 |長舩 隼大||[osafunehayata wiki]
-|小野 暉留||[Windows10(ono hikaru)](https://github.com/human-osaka-game-2020/Windows10-report/wiki/
+|小野 暉留||[Windows10(ono hikaru)](wiki/
 |北川 蒼真||
 |齋藤 寛明||
 |サンカメカ ソーラウィット||
 |詫間 翔介||
-|武市 朋也| [takechi's wiki](https://github.com/human-osaka-game-2020/Windows10-Report/wiki/Windows10-%EF%BC%88%E6%AD%A6%E5%B8%82%E6%9C%8B%E4%B9%9F%EF%BC%89) |
+|武市 朋也| [takechi's wiki](wiki/Windows10-%EF%BC%88%E6%AD%A6%E5%B8%82%E6%9C%8B%E4%B9%9F%EF%BC%89) |
 |辻本 達哉||
 |戸田 陽大||
 |中野 友貴||
