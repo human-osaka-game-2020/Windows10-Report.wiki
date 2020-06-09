@@ -9,7 +9,7 @@
 |齋藤 寛明||
 |サンカメカ ソーラウィット||
 |詫間 翔介||
-|武市 朋也|| [takechi wiki](https://github.com/human-osaka-game-2020/Windows10-Report/wiki/Windows10-%EF%BC%88%E6%AD%A6%E5%B8%82%E6%9C%8B%E4%B9%9F%EF%BC%89/_edit#windows-10update) |
+|武市 朋也|| [takechi wiki]() |
 |辻本 達哉||
 |戸田 陽大||
 |中野 友貴||
