@@ -12,7 +12,7 @@
 |武市 朋也| [takechi's wiki](wiki/Windows10-%EF%BC%88%E6%AD%A6%E5%B8%82%E6%9C%8B%E4%B9%9F%EF%BC%89) |
 |辻本 達哉|[Windows10(TatsuyaTsujimoto)(未完成)][10]|
 |戸田 陽大||
-|中野 友貴||
+|中野 友貴|[nakano's wiki](/wiki/Windows10(yuki-nakano))|
 |三好 匠人||
 |山西 開||
 |山本 飛翔||
