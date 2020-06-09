@@ -13,6 +13,8 @@
 * [クラウドからOSを再インストール可能に](#クラウドからOSを再インストール可能に)
 * [日本語IMEの改善](#日本語IMEの改善)
 * [HDDでも早いパフォーマンス](#HDDでも早いパフォーマンス)
+* [Windows Searchの機能改善](#Windows Searchの機能改善)
+
 
 
 ***
@@ -50,6 +52,7 @@
 さらに、Windows 7に搭載されていたものの、Windows 8以降で排除されてしまったBluetoothのAdvanced Audio Distribution Profile(A2DP)に再び対応。Windows 10搭載のコンピューターをBluetoothスピーカーとしてスマートフォンとペアリングし、スマートフォンの音をPCで再生できるようになりました。
 
 ***
+
 ## DirectX 12 Ultimateの導入
 2020年3月に発表されたDirectX 12 Ultimateが、Windows 10 May 2020 Updateから導入されます。DirectX 12 Ultimateによって、レイトレーシングやメッシュシェーダー、可変レートシェーディングが可能になります。
 
@@ -82,6 +85,11 @@ Windows 10の日本語IMEが改善されました。Windows 10の設定画面に
 ***
 ## HDDでも早いパフォーマンス
 HDDを利用している場合パフォーマンスの改善が期待出来ます。Windows Searchが調整され、システム、ディスク、CPU使用でストレスが発生しづらくなります。Windows Searchはリソースの使用を軽減されます。
+
+***
+## Windows Searchの機能改善
+Windowsキー+Sで呼び出せるWindows Searchも更新されました。以前はCortanaと一体化していましたが、Cortanaが独立した事でデザイン等が変更になりました。
+また、PC内のファイルの検索速度を上げる為に生成されるインデックスですが、こちらの生成作業が特定条件下で停止したり、内部的な負荷を低減する事でユーザーの作業を妨げにくくなっているとの事です。
 
 ***
 
