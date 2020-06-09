@@ -1,12 +1,12 @@
 # Windows10 2004Updateについて
 2020年5月28日に一般公開された、Windows10の機能アップデート「**バージョン2004**」の新機能や機能改善などのおもな変更点を紹介します。
 - [マウスカーソル速度が変更可能に](https://github.com/human-osaka-game-2020/Windows10-Report/wiki/Windows10(Yodai-Toda)#%E3%83%9E%E3%82%A6%E3%82%B9%E3%82%AB%E3%83%BC%E3%82%BD%E3%83%AB%E9%80%9F%E5%BA%A6%E3%81%8C%E5%A4%89%E6%9B%B4%E5%8F%AF%E8%83%BD%E3%81%AB)
-- [テキストインジケーター](https://github.com/human-osaka-game-2020/Windows10-Report/wiki/_new#%E3%83%86%E3%82%AD%E3%82%B9%E3%83%88%E3%82%A4%E3%83%B3%E3%82%B8%E3%82%B1%E3%83%BC%E3%82%BF%E3%83%BC)
-- [仮想デスクトップ名を変更できるように](https://github.com/human-osaka-game-2020/Windows10-Report/wiki/_new#%E4%BB%AE%E6%83%B3%E3%83%87%E3%82%B9%E3%82%AF%E3%83%88%E3%83%83%E3%83%97%E5%90%8D%E3%82%92%E5%A4%89%E6%9B%B4%E3%81%A7%E3%81%8D%E3%82%8B%E3%82%88%E3%81%86%E3%81%AB)
-- [開いていたアプリの復元が強化](https://github.com/human-osaka-game-2020/Windows10-Report/wiki/_new#%E9%96%8B%E3%81%84%E3%81%A6%E3%81%84%E3%81%9F%E3%82%A2%E3%83%97%E3%83%AA%E3%81%AE%E5%BE%A9%E5%85%83%E3%81%8C%E5%BC%B7%E5%8C%96)
-- [日本語IMEがより使いやすく](https://github.com/human-osaka-game-2020/Windows10-Report/wiki/_new#%E6%97%A5%E6%9C%AC%E8%AA%9Eime%E3%81%8C%E3%82%88%E3%82%8A%E4%BD%BF%E3%81%84%E3%82%84%E3%81%99%E3%81%8F)
-- [Windws Subsystem for Linux 2](https://github.com/human-osaka-game-2020/Windows10-Report/wiki/_new#windws-subsystem-for-linux-2)
-- [CortanaがOSから独立](https://github.com/human-osaka-game-2020/Windows10-Report/wiki/_new#cortana%E3%81%8Cos%E3%81%8B%E3%82%89%E7%8B%AC%E7%AB%8B)
+- [テキストインジケーター](https://github.com/human-osaka-game-2020/Windows10-Report/wiki/Windows10(Yodai-Toda)#%E3%83%86%E3%82%AD%E3%82%B9%E3%83%88%E3%82%A4%E3%83%B3%E3%82%B8%E3%82%B1%E3%83%BC%E3%82%BF%E3%83%BC)
+- [仮想デスクトップ名を変更できるように](https://github.com/human-osaka-game-2020/Windows10-Report/wiki/Windows10(Yodai-Toda)#%E4%BB%AE%E6%83%B3%E3%83%87%E3%82%B9%E3%82%AF%E3%83%88%E3%83%83%E3%83%97%E5%90%8D%E3%82%92%E5%A4%89%E6%9B%B4%E3%81%A7%E3%81%8D%E3%82%8B%E3%82%88%E3%81%86%E3%81%AB)
+- [開いていたアプリの復元が強化](https://github.com/human-osaka-game-2020/Windows10-Report/wiki/Windows10(Yodai-Toda)#%E9%96%8B%E3%81%84%E3%81%A6%E3%81%84%E3%81%9F%E3%82%A2%E3%83%97%E3%83%AA%E3%81%AE%E5%BE%A9%E5%85%83%E3%81%8C%E5%BC%B7%E5%8C%96)
+- [日本語IMEがより使いやすく](https://github.com/human-osaka-game-2020/Windows10-Report/wiki/Windows10(Yodai-Toda)#%E6%97%A5%E6%9C%AC%E8%AA%9Eime%E3%81%8C%E3%82%88%E3%82%8A%E4%BD%BF%E3%81%84%E3%82%84%E3%81%99%E3%81%8F)
+- [Windws Subsystem for Linux 2](https://github.com/human-osaka-game-2020/Windows10-Report/wiki/Windows10(Yodai-Toda)#windws-subsystem-for-linux-2)
+- [CortanaがOSから独立](https://github.com/human-osaka-game-2020/Windows10-Report/wiki/Windows10(Yodai-Toda)#cortana%E3%81%8Cos%E3%81%8B%E3%82%89%E7%8B%AC%E7%AB%8B)
 
 ## マウスカーソル速度が変更可能に
 
