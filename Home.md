@@ -13,7 +13,7 @@
 |辻本 達哉|[Windows10(TatsuyaTsujimoto)(未完成)][10]|
 |戸田 陽大|[Toda's wiki](wiki/Windows10(Yodai-Toda))|
 |中野 友貴|[nakano's wiki](wiki/Windows10(yuki-nakano))|
-|三好 匠人||
+|三好 匠人|[Miyoshi wiki](https://github.com/human-osaka-game-2020/Windows10-Report/wiki/Win10_2004_Miyoshi)|
 |山西 開||
 |山本 飛翔||
 
