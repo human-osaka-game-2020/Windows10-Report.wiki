@@ -7,7 +7,7 @@
 |小野 暉留||/[windows10(ono hikaru)](Windows10-report)
 |北川 蒼真||
 |齋藤 寛明||
-|サンカメカ ソーラウィット|[Sora's wiki](https://github.com/human-osaka-game-2020/Windows10-Report.wiki.git)|
+|サンカメカ ソーラウィット|[sora's wiki](https://github.com/human-osaka-game-2020/Windows10-Report/wiki/Windows10-2004-(May-2020-Update)-SUNGKAMEKA-SORAVIT)|
 |詫間 翔介||
 |武市 朋也| [takechi's wiki](wiki/Windows10-%EF%BC%88%E6%AD%A6%E5%B8%82%E6%9C%8B%E4%B9%9F%EF%BC%89) |
 |辻本 達哉|[Windows10(TatsuyaTsujimoto)(未完成)][10]|
