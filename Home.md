@@ -5,7 +5,7 @@
 |大上 篤史||
 |長舩 隼大||[osafunehayata wiki]（https://github.com/human-osaka-game-2020/Windows10-Report.wiki.git）
 |小野 暉留||/[windows10(ono hikaru)](Windows10-report)
-|北川 蒼真| [Kitagawa's Wiki](https://github.com/human-osaka-game-2020/Windows10-Report/wiki/Windows10(kitagawa-souma))|
+|北川 蒼真| [Kitagawa's Wiki](wiki/Windows10(kitagawa-souma))|
 |齋藤 寛明|[saitou's wiki](https://github.com/human-osaka-game-2020/Windows10-Report/wiki/windows10-(hiroaki-saitou))|
 |サンカメカ ソーラウィット|[sora's wiki](https://github.com/human-osaka-game-2020/Windows10-Report/wiki/Windows10-Sungkameka-Soravit)|
 |詫間 翔介||
