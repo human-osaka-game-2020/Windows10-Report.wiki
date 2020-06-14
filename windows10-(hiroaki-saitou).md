@@ -21,7 +21,7 @@ windows Sandboxコンポーネント開発はリリース後も継続ており�
 バージョン2004からWi-Fi企画の最新バージョンであるWi-Fi 6と接続の確認プロトコルであるWPA3がサポートされる  
 どちらの規格にもDragonBloodやKRACKなどの攻撃から守ってくれるため。ユーザーは安全にネットワークに接続できる  
 >※Wi-Fi 6は5Gに対応した新しい規格である[詳細はこちら](https://kakakumag.com/pc-smartphone/?id=13301)  
-* 
+[WPA3の詳細](https://www.ntt.com/bizon/glossary/e-w/wpa3.html)
 
 ## System Guard Secure Launchの改良
 Microsoftはこのアップデートも言及している。デバイスのファームウェアが改ざんされることなくシステムやデータなどの安全を保持した状態でロードするかチェックする機能  
