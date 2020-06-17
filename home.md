@@ -8,7 +8,7 @@
 |北川 蒼真| [Kitagawa's Wiki](wiki/Windows10(kitagawa-souma))|
 |齋藤 寛明|[saitou's wiki](https://github.com/human-osaka-game-2020/Windows10-Report/wiki/windows10-(hiroaki-saitou))|
 |サンカメカ ソーラウィット|[sora's wiki](https://github.com/human-osaka-game-2020/Windows10-Report/wiki/Windows10-Sungkameka-Soravit)|
-|詫間 翔介|[Takuma's wiki](https://github.com/human-osaka-game-2020/Windows10-Report/wiki/windows10-report[Takuma-Shousuke])
+|詫間 翔介|[Takuma's wiki](https://github.com/human-osaka-game-2020/Windows10-Report/wiki/windows10[Takuma-Shousuke])
 |武市 朋也| [takechi's wiki](wiki/Windows10-%EF%BC%88%E6%AD%A6%E5%B8%82%E6%9C%8B%E4%B9%9F%EF%BC%89) |
 |辻本 達哉|[Tsujimoto's wiki](wiki/Windows10(TatsuyaTsujimoto))|
 |戸田 陽大|[Toda's wiki](wiki/Windows10(Yodai-Toda))|
