@@ -61,7 +61,26 @@
 　マイクのサポート
 >サンドボックスは Microsoft が提供している、隔離された環境で  
 安全にアプリを動作する事ができる軽量のデスクトップ環境になります。  
-[seブログ](https://soma-engineering.com/desktop/windows10/what-is-windows-sandbox/2019/06/15/#Windows)
+[seブログ](https://soma-engineering.com/desktop/windows10/what-is-windows-sandbox/2019/06/15/#Windows)  
+
+|osのバージョン   　      |  年数      |
+|  :----:                |   ----     |
+|Windows1.0              |1985年  11月|
+|Windows2.0              |1987年  12月|
+|Windows3.0              |1993年  7月|
+|Windows3.1              |1993年  7月|
+|Windows95　             |1995年  8月|
+|WindowsNT　             |1996年  8月|
+|Windows98　             |1998年  6月|
+|windows2000Professional |2000年  2月|
+|WindowsMe               |2000年  9月|
+|WindowsSever2003        |2003年  4月|
+|WindowsVista            |2007年  1月|
+|WindowsServer2008       |2008年  2月|
+|Windows7                |2009年  10月|
+|WindowsServer2012       |2012年  9月|
+|Windows8                |2012年  10月|
+|Windows10               |2015年  7月|
 
 ---
 
