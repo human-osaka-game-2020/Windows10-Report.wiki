@@ -32,7 +32,7 @@
 
 ### Wibdows Subsystem for Linux
 現在のWindows Subsystem for Linux(WSL1)を強化した「WSL2」が利用できるようになります。
-WSL1に比べLinux[^1]との互換性が高まり、これまで正常に動作しなかったLinuxアプリケーションのほとんどが動作するようになります。
+WSL1に比べLinuxとの互換性が高まり、これまで正常に動作しなかったLinuxアプリケーションのほとんどが動作するようになります。
 
 ### Windowsの組み込みセキュリティ
 **Windows Hello**：Microsoftアカウントで「Windows Hello」の生体認証やPIN等の多要素認証へと移行することで、デバイスのセキュリティが強化されWindowsでパスワードが不要に。
@@ -49,4 +49,3 @@ WSL1に比べLinux[^1]との互換性が高まり、これまで正常に動作�
 [Wndows 10 May 2020 Update(20H1)の更新点](https://www.pc-koubou.jp/magazine/38604#section02-12)  
 [Windows10「バージョン2004」の変更点とは](https://4thsight.xyz/15985#パスワードによるサインインを禁止できるように)  
 [IT用語辞典:Linux](http://e-words.jp/w/Linux.html)  
-[^1]: Linux：Linuxとは、世界で最も普及している、オープンソースのオペレーティングシステム（OS）。いわゆるUNIX敬OSの一種で、プログラムが公開されており誰でも自由に入手や使用、改変、再配布することができる。
