@@ -1,11 +1,20 @@
 # Windows10 2004調査レポート
 
+* [WindowsSubsystemforLinux2](#WindowsSubsystemforLinux2)
 * [簡易操作の機能強化](#簡易操作の機能強化)
 * [Cortanaの機能強化](#Cortanaの機能強化)
 * [言語に関する機能強化](#言語に関する機能強化)
 * [その他の機能強化](#その他の機能強化)
+* [歴代のWindowsバージョン](#歴代のWindowsバージョン)
 
 ---
+## WindowsSubsystemforLinux2
+仮想マシンを用いて本物のLinux環境を構築することができる  
+WSL1が廃止されるわけではなくWSL2との併存になる  
+Plan 9 from Bell Labsというファイル共有プロトコルを用いてWSL1との互換性を確保  
+* Linuxとは  
+主にITサービスのサーバーを稼働させるためのOSとして利用されていれ、CUI上でのコマンド入力を行い操作する  
+オープンソースなのでコストがかからない反面、サポートを受けられない  
 
 ## 簡易操作の機能強化
 * マウスカーソル速度が設定アプリから変更可能に  
@@ -63,6 +72,8 @@
 安全にアプリを動作する事ができる軽量のデスクトップ環境になります。  
 [seブログ](https://soma-engineering.com/desktop/windows10/what-is-windows-sandbox/2019/06/15/#Windows)  
 
+
+## 歴代のWindowsバージョン
 |osのバージョン   　      |  年数      |
 |  :----:                |   ----     |
 |Windows1.0              |1985年  11月|
@@ -80,11 +91,16 @@
 |Windows7                |2009年  10月|
 |WindowsServer2012       |2012年  9月|
 |Windows8                |2012年  10月|
-|Windows10               |2015年  7月|
+|Windows10               |2015年  7月|  
+
+* Windows95発表前  
+CUIでコマンドを打ち込んでプログラムを起動していた
+* Windows95以降  
+GUIが改善されマウスでの操作が可能に
+Windows95には標準でインターネットに接続するための機能とWEBブラウザが搭載していたり、周辺機器の接続設定が容易にできるようになった。
+* WindowsNTは事務処理とServer向けとして開発された
 
 ---
-
-
 
 ## 感想
 今回Windows2004について調べてみて、知らなかった機能について知れました。  
@@ -100,3 +116,4 @@
 [WPTeq ](https://wpteq.org/windows/post-61021/)  
 [ “What’s new for IT pros in Windows 10, version 2004”](https://techcommunity.microsoft.com/t5/windows-it-pro-blog/what-s-new-for-it-pros-in-windows-10-version-2004/ba-p/1419764)   
 [上記サイトの翻訳サイト](https://blogs.windows.com/japan/2020/06/05/what-s-new-for-it-pros-in-windows-10-version-2004/#access)  
+[atmarkit](https://www.atmarkit.co.jp/ait/articles/1906/14/news019.html)
