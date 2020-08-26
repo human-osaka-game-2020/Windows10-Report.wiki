@@ -167,5 +167,6 @@ Windows10の更新が来ていたことも知らなかったのでMicrosoftの�
 [アップデート履歴](https://docs.microsoft.com/ja-jp/windows/whats-new/)<br>
 [公式ブログ](https://blogs.windows.com/windowsexperience/2020/05/27/whats-new-in-the-windows-10-may-2020-update/)<br>
 [YouTubeの動画](https://www.youtube.com/watch?v=202KzBrH9F0)
+[公式ブログEDGE](https://blogs.windows.com/msedgedev/2020/05/19/microsoft-edge-news-developers-build-2020/)
 
 著：三好
