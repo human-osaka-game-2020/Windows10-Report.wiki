@@ -93,7 +93,9 @@ Plan 9 from Bell Labsというファイル共有プロトコルを用いてWSL1�
 |Windows8                |2012年  10月|
 |Windows10               |2015年  7月|  
 
+* Windows発売前のOSはMS-DOS
 * Windows95発表前  
+Windowsという名前だがOSではなくMS-DOS上で動かしていた  
 CUIでコマンドを打ち込んでプログラムを起動していた
 * Windows95以降  
 GUIが改善されマウスでの操作が可能に
