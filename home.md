@@ -3,7 +3,7 @@
 |:--:|---|
 |相坂 佑真| [Aisaka's wiki](wiki/%E7%9B%B8%E5%9D%82%E3%80%80%E4%BD%91%E7%9C%9F(Aisaka-Yuma)windows10-2004up%E8%AA%B2%E9%A1%8C) |
 |大上 篤史|[oogami's wiki](https://github.com/human-osaka-game-2020/Windows10-Report/wiki/Windows10%EF%BC%88oogami%EF%BC%89)|
-|長舩 隼大|https://github.com/human-osaka-game-2020/Windows10-Report.wiki.git
+|長舩 隼大|https://github.com/human-osaka-game-2020/Windows10-Report/wiki/git
 |小野 暉留|[Ono wiki](https://github.com/human-osaka-game-2020/Windows10-Report/wiki/windows10-report(ono-hikaru))|
 |北川 蒼真| [Kitagawa's Wiki](wiki/Windows10(kitagawa-souma))|
 |齋藤 寛明|[saitou's wiki](https://github.com/human-osaka-game-2020/Windows10-Report/wiki/windows10-(hiroaki-saitou))|
