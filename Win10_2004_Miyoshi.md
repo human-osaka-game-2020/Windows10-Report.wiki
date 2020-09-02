@@ -153,7 +153,7 @@ Chromeの拡張機能に同じようなものがあれば二度とEDGEを使う�
 他にも
 * 右端での折り返しを有効にした場合に行番号と列番号を表示するようになった
 * 保存されていない場合にタイトルバーに「 * 」が表示されるようになった<br>
-<img src="https://news.mynavi.jp/article/win10tips-517/images/002.jpg" width="600">
+<img src="https://news.mynavi.jp/article/win10tips-517/images/002.jpg" width="600"><br>
 * 新たなショートカットキーの追加<br>
 など
 >メモ帳の更新内容は2004にアップデートしなくても反映される模様
