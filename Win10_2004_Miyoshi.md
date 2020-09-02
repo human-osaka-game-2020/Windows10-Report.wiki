@@ -86,7 +86,7 @@ AのPCでコピーしたテキスト、画像をBのPCで貼り付け、など�
 この機能を使おうとするとわかるのだが、Windows + Vで張り付ける時に、クリップボードの履歴が見れるようになるのである。<br>
 これは、クリップボードに複数のデータを保存できるようなもので、どんな作業をするにもこの機能は便利である。
 
-<img src="https://www.minihack-lab.com/images/windows10-cloud-clipboard/windows10-cloud-clipboard01.jpg" width="500">
+<img src="https://www.minihack-lab.com/images/windows10-cloud-clipboard/windows10-cloud-clipboard01.jpg" width="200">
 
 私はこの機能をWindows 10最大の機能であると思う。<br>
 macでも同じような機能をもったアプリがあるらしいが、画像を見た限りでは使いにくそうだった。
