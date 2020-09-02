@@ -140,6 +140,9 @@ AIアシスタントの「Cortana」はOSから独立した機能となった。
   * サイドバー検索を使うと別のウィンドウに移動することなく調べることができる<br>
 <img src="https://46c4ts1tskv22sdav81j9c69-wpengine.netdna-ssl.com/wp-content/uploads/prod/sites/33/2020/05/ff9a26c30f0ce147c1ffd2000700d808.gif" width="500">
 
+自分はこれからもChromeを使う予定ではあるがサイドバー検索は凄く便利そうだと思った。<br>
+Chromeの拡張機能に同じようなものがあれば二度とEDGEを使うことはないだろう。
+
 <a id="notepad"></a>
 
 ### **メモ帳の追加機能**
