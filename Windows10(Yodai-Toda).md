@@ -18,7 +18,13 @@
 日本では、当時の[DOS/V](#DOS/V)の流行とともにその事実上の後継であるWindows 3.1が爆発的に売れる。  
 **windows 95**  
 Windows 95が発売され、世界的なヒット商品となった。Windows 95はシステム的にはWindows 3.xの改良版である。  
-
+**Windows 98**  
+**Windows ME**  
+**Windows XP**  
+**Windows Vista**  
+**Windows 7**  
+**Windows 8**  
+**Windows 10**  
 ## マウスカーソル速度が変更可能に
 
 「設定」の「デバイス」＞「マウス」ページから、マウスカーソルの速度を設定できるようになります。
