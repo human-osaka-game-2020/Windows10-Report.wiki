@@ -62,6 +62,24 @@ Windows10バージョン2004では、以下の機能が削除されます。
 ・「モバイルプラン」「メッセージング」アプリ
 参考→*https://docs.microsoft.com/en-us/windows/deployment/planning/windows-10-removed-features*
 
+># AppleSiliconが追加されることによって、変わること
+・まず、いままではIntelを使用していたが、それをなくして新しいAppleSiliconというプロセッサが導入されます。
+>## Appleが使用していたCPUの歴史
+-1984年〜1990年（Macintosh）  ：Motorola 68000
+-1991年〜2005年（PowerPC Mac）：IBM PowerPC
+-2006年〜2020年（Intel Mac）  ：Intel x86、x64
+-2020年末〜    （Apple Mac）  ：Apple Silicon
+・MakBookやiPhoneの電力効率がよくなる(と同時に、パフォーマンスも向上する)【メリット】
+・先生が使っているような、macでwindowsを起動できるかはまだ不明【デメリット】
+・Apple SiliconのMacはiPhone、iPadのAプロセッサがベースとなってるので、iOSアプリをMacで起動できるようになる【メリット】
+
+
+
+
+
+
+
+
 # 感じたこと
 今まで、パソコンでゲームをしていたが、Windowsについて、詳しく調べる機会がなかったので、たくさん知識をつける機会ができて、とても良い経験になった。
 これからは、アップデートが入ったら、何が変更されたのか確認しようと思った。
