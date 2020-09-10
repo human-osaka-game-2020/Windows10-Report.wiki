@@ -76,7 +76,7 @@ Windows To Go
 「Cortana」については、OSから切り離されて、独自アプリとして今後も開発されるようです。
 
 参考サイト
-https://qiita.com/Qiita/items/c686397e4a0f4f11683d  
+[Mark down参考サイト](https://qiita.com/Qiita/items/c686397e4a0f4f11683d)  
 
 
 
