@@ -1,6 +1,6 @@
 # Windows10 2004Updateについて
 2020年5月28日に一般公開された、Windows10の機能アップデート「**バージョン2004**」の新機能や機能改善などのおもな変更点を紹介します。
-- [Windowsの歴史](#Windowsの歴史)
+- [Windows10の歴史](#Windows10の歴史)
 - [マウスカーソル速度が変更可能に](#マウスカーソルの速度が変更可能に)
 - [テキストインジケーター](#テキストインジケーター)
 - [仮想デスクトップ名を変更できるように](#仮想デスクトップ名を変更できるように)
@@ -9,22 +9,22 @@
 - [Windows_Subsystem_for_Linux_2](#Windows_Subsystem_for_Linux_2)
 - [CortanaがOSから独立](#CortanaがOSから独立)
 
-## Windowsの歴史
-**Windows 1.0**  
-複数のウィンドウを画面に重ねて表示できなかった。  
-**Windows 2.0**  
-ウィンドウの重ね合わせが可能となった。1.0より大幅に実用性は高まった。  
-**Windows 3.1**  
-日本では、当時の[DOS/V](#DOS/V)の流行とともにその事実上の後継であるWindows 3.1が爆発的に売れる。  
-**windows 95**  
-Windows 95が発売され、世界的なヒット商品となった。Windows 95はシステム的にはWindows 3.xの改良版である。  
-**Windows 98**  
-**Windows ME**  
-**Windows XP**  
-**Windows Vista**  
-**Windows 7**  
-**Windows 8**  
-**Windows 10**  
+## Windows10の歴史
+|バージョン|名前|
+|:--:|---|
+|10.0|初期バージョン|
+|1511|November Update|
+|1607|Anniversary Update|
+|1703|Creators Update|
+|1709|Fall Creators Update|
+|1803|April 2018 Update|
+|1807|October 2018 Update|
+|1903|May 2019 Update|
+|1909|November 2019 Update|
+|2004|May 2020 Update|
+
+上の表がWindows10になってからのアップデートの歴史です。  
+バージョンの4桁の番号はリリースのタイミングを示しています。年二回のスパンでリリースされています。
 ## マウスカーソル速度が変更可能に
 
 「設定」の「デバイス」＞「マウス」ページから、マウスカーソルの速度を設定できるようになります。
@@ -58,14 +58,11 @@ WSL1との違いを簡潔に言うと、WSL2は、Linuxカーネルが動作す�
 
 Windows10が初登場した当時注目された、AIアシスタント機能「Cortana」がOSから独立した機能になりました。
 
-### DOS/V
->DOS/V（ドスブイ）は、1990年に日本アイ・ビー・エムが発表したパーソナルコンピュータ用のオペレーティングシステムの通称である。PC/AT互換機上で稼働し、日本語専用のハードウェアを必要とせずに、ソフトウェアだけで日本語表示を可能にした。  
-引用元：[https://ja.wikipedia.org/wiki/DOS/V#:~:text=DOS%2FV%EF%BC%88%E3%83%89%E3%82%B9%E3%83%96%E3%82%A4%EF%BC%89%E3%81%AF,%E8%A1%A8%E7%A4%BA%E3%82%92%E5%8F%AF%E8%83%BD%E3%81%AB%E3%81%97%E3%81%9F%E3%80%82](https://ja.wikipedia.org/wiki/DOS/V#:~:text=DOS%2FV%EF%BC%88%E3%83%89%E3%82%B9%E3%83%96%E3%82%A4%EF%BC%89%E3%81%AF,%E8%A1%A8%E7%A4%BA%E3%82%92%E5%8F%AF%E8%83%BD%E3%81%AB%E3%81%97%E3%81%9F%E3%80%82)
-
 ### 所感
 今回Windowsについてあまり知らなかったので、多くのことを知ることができました。
 僕の知らない機能がこんなにもたくさんあり、まだまだ知らないことがあると考えると、自分がどれだけパソコンのことを知らないかわかりました。
 
-参考にさせていただいたサイト様：
-[4thsight.xyz](https://4thsight.xyz/15985)
+**参考にさせていただいたサイト様**  
+[4thsight.xyz](https://4thsight.xyz/15985)  
+[ptpclatter.click](https://www.ptpclatter.click/entry/windows-history-version)
 
